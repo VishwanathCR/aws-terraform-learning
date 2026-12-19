@@ -1,0 +1,9 @@
+**Interview Feedback: Not Recommended**
+
+The candidate demonstrated a basic understanding of Java and related backend technologies. However, during the technical discussion, the candidate was unable to demonstrate the expected depth of technical knowledge and practical hands-on experience required for the Lead Java Developer position.
+
+There were gaps in understanding of core Java concepts, advanced Java features, Spring Boot, SQL, multithreading and system design. The candidate also needs to demonstrate stronger problem-solving skills and the ability to explain technical implementations and real-world scenarios in depth.
+
+Considering the technical expectations and experience level required for this role, the candidate does not meet the required technical criteria at this stage.
+
+**Recommendation: Not Suitable for the Current Role.**
