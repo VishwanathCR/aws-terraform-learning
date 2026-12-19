@@ -7,3 +7,20 @@ There were gaps in understanding of core Java concepts, advanced Java features, 
 Considering the technical expectations and experience level required for this role, the candidate does not meet the required technical criteria at this stage.
 
 **Recommendation: Not Suitable for the Current Role.**
+
+
+
+
+
+
+
+
+**Interview Feedback: Recommended for Next Round**
+
+The candidate demonstrated good technical knowledge and a strong understanding of Java and related backend technologies. They were able to explain core concepts, modern Java features, Spring Boot, SQL, multithreading and system design with reasonable technical depth.
+
+The candidate demonstrated practical hands-on experience and was able to relate technical concepts to real-world project scenarios. Their problem-solving approach, understanding of backend application development and ability to discuss technical implementations were satisfactory.
+
+Overall, the candidate meets the technical expectations for the initial screening round and appears suitable for further evaluation.
+
+**Recommendation: Selected for the Next Round.**
