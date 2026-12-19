@@ -39,3 +39,18 @@ The candidate did not meet the technical expectations for the Lead Java Develope
 Communication was also below the expected standard, particularly in explaining technical concepts and articulating problem-solving approaches.
 
 **Recommendation: Not Recommended for the Next Round.**
+
+
+
+
+
+
+**Interview Feedback: Not Recommended**
+
+The candidate demonstrated good technical knowledge and understanding of Core Java and backend application development.
+
+However, the candidate could not demonstrate the required practical hands-on experience and technical understanding of AWS and cloud technologies expected for this Lead Java Developer position.
+
+Considering the overall requirements of the role, particularly the need for backend development expertise along with cloud knowledge and deployment exposure, the candidate's current skill set does not fully align with the position's expectations.
+
+**Final Recommendation: Not Selected for the Next Round.**
