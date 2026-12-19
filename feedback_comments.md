@@ -24,3 +24,18 @@ The candidate demonstrated practical hands-on experience and was able to relate 
 Overall, the candidate meets the technical expectations for the initial screening round and appears suitable for further evaluation.
 
 **Recommendation: Selected for the Next Round.**
+
+
+
+
+
+
+
+
+
+
+The candidate did not meet the technical expectations for the Lead Java Developer role. There were significant gaps in fundamental and advanced Java concepts, Spring Boot, multithreading, SQL and system design. The candidate was unable to demonstrate the required hands-on experience and technical depth expected at this level.
+
+Communication was also below the expected standard, particularly in explaining technical concepts and articulating problem-solving approaches.
+
+**Recommendation: Not Recommended for the Next Round.**
